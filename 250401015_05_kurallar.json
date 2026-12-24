@@ -1,0 +1,22 @@
+[
+    {
+        "ip": "127.0.0.1",
+        "port": 50015,
+        "karar": "İZİN VERİLDİ"
+    },
+    {
+        "ip": "127.0.0.1",
+        "port": 50115,
+        "karar": "ENGELLENDİ"
+    },
+    {
+        "ip": "127.0.0.1",
+        "port": 50215,
+        "karar": "İZİN VERİLDİ"
+    },
+    {
+        "ip": "127.0.0.1",
+        "port": 50315,
+        "karar": "ENGELLENDİ"
+    }
+]
