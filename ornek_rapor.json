@@ -1,0 +1,11 @@
+{
+    "ip": "127.0.0.1",
+    "port": 50315,
+    "kural_karari": "ENGELLENDİ",
+    "socket_sonucu": "BAĞLANTI KURULDU",
+    "socket_ayrintisi": "TCP bağlantısı başarılı.",
+    "tutarli": false,
+    "tutarsizlik": true,
+    "severity": "High",
+    "öneri": "Erişime açık portu ve gerçek güvenlik duvarı kuralını kontrol edin."
+}

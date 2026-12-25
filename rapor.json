@@ -1,11 +1,11 @@
 {
     "ip": "127.0.0.1",
-    "port": 50215,
-    "kural_karari": "İZİN VERİLDİ",
+    "port": 50315,
+    "kural_karari": "ENGELLENDİ",
     "socket_sonucu": "BAĞLANTI KURULAMADI",
     "socket_ayrintisi": "Bağlantı zaman aşımına uğradı.",
-    "tutarli": false,
-    "tutarsizlik": true,
-    "severity": "Medium",
-    "öneri": "Servisin çalıştığını ve güvenlik duvarı kurallarını kontrol edin."
+    "tutarli": true,
+    "tutarsizlik": false,
+    "severity": "Low",
+    "öneri": "Engelleme kuralını koruyun; gerçek güvenlik duvarı ayarlarını doğrulayın."
 }
