@@ -1,13 +1,5 @@
-"""Yerel TCP bağlantı sonucunu kurallar.json içindeki kararla karşılaştırır.
-
-Proje klasöründe `python 250401015_05.py` komutuyla çalıştırın.
-Program kuralları bu dosyanın bulunduğu klasörden okur ve sonucu aynı
-klasördeki rapor.json dosyasına yazar. Yeni sonuç önceki raporun yerini alır.
-"""
-
 import json
 import socket
-from pathlib import Path
 
 
 def kural_bul(kurallar, ip, port):
@@ -43,9 +35,7 @@ def degerlendir(karar, durum):
 
 def main():
     try:
-        klasor = Path(__file__).resolve().parent
-        rapor_yolu = klasor / "rapor.json"
-        with (klasor / "kurallar.json").open("r", encoding="utf-8") as dosya:
+        with open("kurallar.json", "r", encoding="utf-8") as dosya:
             kurallar = json.load(dosya)
         ip = input("Hedef IP (127.x.x.x): ").strip()
         port = int(input("Hedef port: "))
@@ -67,10 +57,10 @@ def main():
             "severity": severity,
             "öneri": oneri
         }
-        with rapor_yolu.open("w", encoding="utf-8") as dosya:
+        with open("rapor.json", "w", encoding="utf-8") as dosya:
             json.dump(rapor, dosya, ensure_ascii=False, indent=4)
         print(json.dumps(rapor, ensure_ascii=False, indent=4))
-        print(f"Rapor {rapor_yolu} dosyasına kaydedildi.")
+        print("Rapor rapor.json dosyasına kaydedildi.")
     except (OSError, ValueError, TypeError, KeyError) as hata:
         print("Girdi veya dosya hatası:", hata)
 
